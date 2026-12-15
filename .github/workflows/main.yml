@@ -1,5 +1,5 @@
 
-name: Update official VPN catalog links
+name: Update VPN subscriptions
 
 on:
   schedule:
@@ -14,23 +14,67 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download country index
+      - name: Download country subscriptions
         run: |
-          curl --fail --location --silent --show-error \
-            "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/Countries/index.json" \
-            -o catalog-index.json
+          python3 - <<'PY'
+          import json
+          import shutil
+          import tempfile
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          base = "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/"
+          index_url = base + "Countries/index.json"
+
+          with urlopen(index_url, timeout=30) as response:
+              index_bytes = response.read()
+
+          catalog = json.loads(index_bytes)
+          countries = catalog.get("countries", [])
+
+          if not countries:
+              raise RuntimeError("Country list is empty")
+
+          with tempfile.TemporaryDirectory() as temp:
+              stage = Path(temp) / "subscriptions"
+              stage.mkdir()
+
+              for country in countries:
+                  code = country["code"]
+                  filename = country["file"]
+
+                  if not code.isalnum() or not filename.startswith("Countries/") or ".." in Path(filename).parts:
+                      raise RuntimeError("Invalid country entry")
+
+                  with urlopen(base + filename, timeout=45) as response:
+                      content = response.read()
+
+                  if not content.strip():
+                      raise RuntimeError(f"Empty subscription: {code}")
+
+                  (stage / f"{code}.txt").write_bytes(content)
+                  print(f"Downloaded {code}: {len(content)} bytes")
+
+              if Path("subscriptions").exists():
+                  shutil.rmtree("subscriptions")
+
+              shutil.copytree(stage, "subscriptions")
+
+          Path("catalog-index.json").write_bytes(index_bytes)
+          print(f"Successfully downloaded {len(countries)} countries")
+          PY
 
       - name: Save changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog-index.json
+          git add catalog-index.json subscriptions/
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update country catalog links"
+            git commit -m "Update VPN country subscriptions"
             git push
           fi

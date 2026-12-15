@@ -1,0 +1,14 @@
+#profile-title: @Raydikalx — ISRAEL (IL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — ISRAEL (IL) — 5 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://90b92c89-a06d-4e83-8ea9-75f95bdb3824@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 16D36F
+vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&host=e9cc2et.se-p1.hopnode.icu&path=%2F&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 28D939
+vless://e9ba22e6-6a65-404a-a117-7a512332506e@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 273ADD
+vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | FDAC01
+vless://a556f948-42cc-4746-9f68-9a501cf40e8b@e9cc2et.se-p1.hopnode.icu:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 94F52D

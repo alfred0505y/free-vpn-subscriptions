@@ -3,9 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ESTONIA (EE) — 2 configs
+# @Raydikalx — ESTONIA (EE) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
 vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#EE 🇪🇪 | @Raydikalx | 2F3B70
 vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=firefox&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&spx=%2F&type=tcp#EE 🇪🇪 | @Raydikalx | D81EDB
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&security=reality&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop&type=tcp#EE 🇪🇪 | @Raydikalx | 2725B5

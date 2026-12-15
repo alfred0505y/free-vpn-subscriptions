@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — BULGARIA (BG)
+#profile-title: @Raydikalx — THAILAND (TH)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — BULGARIA (BG) — 1 configs
+# @Raydikalx — THAILAND (TH) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#BG 🇧🇬 | @Raydikalx | 02BB68
+vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAUmF5ZGlrYWx4IHwgQ0RDNDcxIiwiYWRkIjoiOC4yMTMuMjE1LjY5IiwicG9ydCI6IjUzNjEyIiwiaWQiOiI3MTI4ZjZjOC03ODViLTRiNmUtZWExOS1jNTQzMzRlMzYzNDEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsInBhdGgiOiIvMTExIn0=

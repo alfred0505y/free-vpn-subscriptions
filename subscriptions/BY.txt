@@ -1,0 +1,11 @@
+#profile-title: @Raydikalx — BELARUS (BY)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — BELARUS (BY) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&mode=auto&path=%2F&security=none&type=xhttp#BY 🇧🇾 | @Raydikalx | 796001
+vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?security=reality&encryption=none&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=by.global-cdn.org&sid=7a3f9e2b1c8d4f6a#BY 🇧🇾 | @Raydikalx | ADA75C

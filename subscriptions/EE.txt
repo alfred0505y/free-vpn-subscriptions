@@ -1,0 +1,11 @@
+#profile-title: @Raydikalx — ESTONIA (EE)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — ESTONIA (EE) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#EE 🇪🇪 | @Raydikalx | 2F3B70
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=firefox&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&spx=%2F&type=tcp#EE 🇪🇪 | @Raydikalx | D81EDB

@@ -1,0 +1,10 @@
+#profile-title: @Raydikalx — ALBANIA (AL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — ALBANIA (AL) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?encryption=none&type=grpc&security=reality&serviceName=grpc&sni=dji.com&fp=chrome&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&spx=/#AL 🇦🇱 | @Raydikalx | 3F4F66

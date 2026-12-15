@@ -1,0 +1,10 @@
+#profile-title: @Raydikalx — INDONESIA (ID)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — INDONESIA (ID) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://5dc3e613-2c3d-4ddd-884c-1fe738719327@31.59.197.10:443?flow=xtls-rprx-vision&fp=firefox&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&security=reality&sid=4fa44664f6a566d3&sni=nld.milas.click&type=tcp#ID 🇮🇩 | @Raydikalx | FD2B06

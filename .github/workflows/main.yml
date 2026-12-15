@@ -67,14 +67,62 @@ jobs:
           print(f"Successfully downloaded {len(countries)} countries")
           PY
 
+      - name: Build all-country subscription
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          protocols = (
+              "ss://",
+              "vmess://",
+              "vless://",
+              "trojan://",
+              "hysteria://",
+              "hysteria2://",
+              "tuic://",
+              "wireguard://",
+              "socks://",
+              "socks5://",
+          )
+
+          unique = []
+          seen = set()
+
+          for file in sorted(Path("subscriptions").glob("*.txt")):
+              for line in file.read_text(
+                  encoding="utf-8", errors="ignore"
+              ).splitlines():
+                  line = line.strip()
+
+                  if line.startswith(protocols) and line not in seen:
+                      seen.add(line)
+                      unique.append(line)
+
+          if not unique:
+              raise RuntimeError("No valid configuration links found")
+
+          output = [
+              "#profile-title: FREE VPN — ALL COUNTRIES",
+              "#profile-update-interval: 1",
+              *unique,
+          ]
+
+          Path("ALL.txt").write_text(
+              "\n".join(output) + "\n",
+              encoding="utf-8"
+          )
+
+          print(f"Total unique configurations: {len(unique)}")
+          PY
+
       - name: Save changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog-index.json subscriptions/
+          git add catalog-index.json subscriptions/ ALL.txt
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update VPN country subscriptions"
+            git commit -m "Update all-country VPN subscription"
             git push
           fi

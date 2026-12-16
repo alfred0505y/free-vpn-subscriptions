@@ -3,15 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ISRAEL (IL) — 8 configs
+# @Raydikalx — ISRAEL (IL) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#IL 🇮🇱 | @Raydikalx | 89BD52
-vless://a556f948-42cc-4746-9f68-9a501cf40e8b@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | AF78FA
-vless://38fb8354-b664-4c72-b33b-38ff00021b6c@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 3F2B1D
-vless://e9ba22e6-6a65-404a-a117-7a512332506e@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 273ADD
-vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | FDAC01
-vless://a556f948-42cc-4746-9f68-9a501cf40e8b@e9cc2et.se-p1.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 94F52D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.176.255.9:19999#IL 🇮🇱 | @Raydikalx | 89BD52
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#IL 🇮🇱 | @Raydikalx | 5DF2AE
-vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&host=e9cc2et.se-p1.hopnode.icu&path=%2F&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 28D939

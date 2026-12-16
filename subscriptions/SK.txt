@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — NIGER (NE)
+#profile-title: @Raydikalx — SLOVAKIA (SK)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — NIGER (NE) — 1 configs
+# @Raydikalx — SLOVAKIA (SK) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?security=reality&encryption=none&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=8cc3e3t.us12.safetunn.shop&sid=0fce982486ad9e62#NE 🇳🇪 | @Raydikalx | CC4420
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#SK 🇸🇰 | @Raydikalx | 19724B

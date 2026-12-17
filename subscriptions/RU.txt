@@ -3,15 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 8 configs
+# @Raydikalx — RUSSIA (RU) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&mode=auto&path=%2Fassets%2Fnlrelay01%2F&security=tls&type=xhttp#RU 🇷🇺 | @Raydikalx | 8378B9
+vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?fp=firefox&security=tls&serviceName=3e99d50d5740985d&sni=poldernet.top&type=grpc#RU 🇷🇺 | @Raydikalx | 0D6FE1
+vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?alpn=h2&fp=firefox&security=tls&serviceName=3e99d50d5740985d&sni=poldernet.top&type=grpc#RU 🇷🇺 | @Raydikalx | D56409
+vless://86b471e4-8f6b-47c6-b21e-cc6f6b40dc12@deltawerf.top:443?alpn=h2&fp=firefox&security=tls&serviceName=3e99d50d5740985d&sni=deltawerf.top&type=grpc#RU 🇷🇺 | @Raydikalx | 3F27F2
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#RU 🇷🇺 | @Raydikalx | E3E20F
-vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397#RU 🇷🇺 | @Raydikalx | 91C0D6
-vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?path=/euapws&security=tls&alpn=http/1.1&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=ras.rtkdvbr.cc#RU 🇷🇺 | @Raydikalx | 1B6F98
-vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?mode=auto&path=/api/v2/nl-xhttp/&security=tls&encryption=none&insecure=0&host=ru-nltw1.wemakecode.ru&fp=chrome&type=xhttp&allowInsecure=0&sni=ru-nltw1.wemakecode.ru#RU 🇷🇺 | @Raydikalx | E118CA
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#RU 🇷🇺 | @Raydikalx | A844B8
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#RU 🇷🇺 | @Raydikalx | 6676D2
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.130:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-05.maxcdn.lc&type=grpc#RU 🇷🇺 | @Raydikalx | 10BD07
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?mode=auto&path=/api/v2/nl-xhttp/&security=tls&encryption=none&insecure=0&host=ru-nltw1.wemakecode.ru&fp=chrome&type=xhttp&allowInsecure=0&sni=ru-nltw1.wemakecode.ru#RU 🇷🇺 | @Raydikalx | E118CA

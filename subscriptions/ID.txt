@@ -3,13 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — INDONESIA (ID) — 6 configs
+# @Raydikalx — INDONESIA (ID) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://2f49c718-8ef1-430b-9b37-c4e43bc57759@31.59.197.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nld.milas.click&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&sid=4fa44664f6a566d3&fp=firefox#ID 🇮🇩 | @Raydikalx | 9237F2
-vless://5dc3e613-2c3d-4ddd-884c-1fe738719327@31.59.197.10:443?flow=xtls-rprx-vision&fp=firefox&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&security=reality&sid=4fa44664f6a566d3&sni=nld.milas.click&type=tcp#ID 🇮🇩 | @Raydikalx | FD2B06
-vless://5dc3e613-2c3d-4ddd-884c-1fe738719327@31.59.197.17:443?flow=xtls-rprx-vision&fp=firefox&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&security=reality&sid=4fa44664f6a566d3&sni=nld.milas.click&type=tcp#ID 🇮🇩 | @Raydikalx | E819AE
-vless://532f1424-1d3b-45bf-974d-6376671dad1d@31.59.197.58:443?flow=xtls-rprx-vision&security=reality&sni=nld.milas.click&fp=firefox&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&sid=4fa44664f6a566d3#ID 🇮🇩 | @Raydikalx | 3700D1
-vmess://eyJ2IjpudWxsLCJwcyI6IklEIPCfh67wn4epIHwgQFJheWRpa2FseCB8IDk4Nzg0MyIsImFkZCI6Ijg3LjIyOS40OC42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJJRCDwn4eu8J+HqSB8IEBSYXlkaWthbHggfCA5ODc4NDMifQ==
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguNiIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJJRCDwn4eu8J+HqSB8IEBSYXlkaWthbHggfCA1MjNGMDciLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJ2IjpudWxsLCJwcyI6IklEIPCfh67wn4epIHwgQFJheWRpa2FseCB8IDk4Nzg0MyIsImFkZCI6Ijg3LjIyOS40OC42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJJRCDwn4eu8J+HqSB8IEBSYXlkaWthbHggfCA5ODc4NDMifQ==

@@ -3,10 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ROMANIA (RO) — 3 configs
+# @Raydikalx — ROMANIA (RO) — 4 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJSTyDwn4e38J+HtCB8IEBSYXlkaWthbHggfCA4QTMwRDAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJSTyDwn4e38J+HtCB8IEBSYXlkaWthbHggfCA4QTMwRDAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.18:19999#RO 🇷🇴 | @Raydikalx | 47FACA
+vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlJPIPCfh7fwn4e0IHwgQFJheWRpa2FseCB8IDhBMzBEMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIiLCJuYW1lIjoiUk8g8J+Ht/Cfh7QgfCBAUmF5ZGlrYWx4IHwgOEEzMEQwIn0=
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=raw#RO 🇷🇴 | @Raydikalx | E22098
 vless://39a3a902-ac58-4039-8556-a16f7ee3d0fe@162.249.125.152:443?security=reality&encryption=none&pbk=EJs7N_nnKvhzDvtMpbztdeE8b_KZUxSC8DVTo0Qq5V4&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=312cc83c#RO 🇷🇴 | @Raydikalx | 3EF6CD

@@ -3,13 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — IRAN (IR) — 6 configs
+# @Raydikalx — IRAN (IR) — 4 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
 vless://b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce@176.117.107.240:55749?security=reality&encryption=mlkem768x25519plus.native.0rtt.-m2bSMnZ9RxrJyijP5NaghYWn2nzZEzrNzKd46ZAiVM&pbk=jGTw2A3OVtL8vxvB5knXRvB7WYyedft4K9I2wRNlHXs&headerType=&fp=chrome&type=tcp&sni=play.google.com&sid=f3c0030178c382ac#IR 🇮🇷 | @Raydikalx | E4F77A
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464#IR 🇮🇷 | @Raydikalx | 422138
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#IR 🇮🇷 | @Raydikalx | D58EEE
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#IR 🇮🇷 | @Raydikalx | A12E00
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#IR 🇮🇷 | @Raydikalx | D82591
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#IR 🇮🇷 | @Raydikalx | D58EEE
-vless://8a0f9977-65ae-470b-abce-91c803a7f4ca@185.53.143.115:24491?security=reality&encryption=none&pbk=rSwagWdAlSt5E-bgKuHkQRJjHNSDPN8LUfCs3W4zEDs&headerType=none&fp=chrome&spx=%2Fa2903489ae05c0a&type=tcp&sni=www.google.com&sid=6fdd178d020ac8a1#IR 🇮🇷 | @Raydikalx | 3A119F

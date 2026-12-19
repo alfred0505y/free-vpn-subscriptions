@@ -7,6 +7,6 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.18:19999#MX 🇲🇽 | @Raydikalx | BA6A20
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.36:19999#MX 🇲🇽 | @Raydikalx | 56A80E
-vmess://eyJ2IjoiMiIsInBzIjoiTVgg8J+HsvCfh70gfCBAUmF5ZGlrYWx4IHwgRjMxQjlEIiwiYWRkIjoiMTUxLjI0Mi4yMC4xNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.18:19999#MX 🇲🇽 | @Raydikalx | BA6A20
+vmess://eyJhZGQiOiIxNTEuMjQyLjIwLjE1IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTEzNzEsInBzIjoiTVgg8J+HsvCfh70gfCBAUmF5ZGlrYWx4IHwgRjMxQjlEIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6Ik1YIPCfh7Lwn4e9IHwgQFJheWRpa2FseCB8IEYzMUI5RCJ9

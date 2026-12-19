@@ -7,4 +7,4 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&encryption=none&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#NG 🇳🇬 | @Raydikalx | AFBBAC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#NG 🇳🇬 | @Raydikalx | 2C6D3C

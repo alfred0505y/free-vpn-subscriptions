@@ -3,11 +3,12 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ISRAEL (IL) — 4 configs
+# @Raydikalx — ISRAEL (IL) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.18:19999#IL 🇮🇱 | @Raydikalx | 27335F
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#IL 🇮🇱 | @Raydikalx | 89BD52
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.176.255.18:19999#IL 🇮🇱 | @Raydikalx | 27335F
-vmess://eyJ2IjpudWxsLCJwcyI6IklMIPCfh67wn4exIHwgQFJheWRpa2FseCB8IDIxOTQxNCIsImFkZCI6Ijc5LjE3Ni4yNTUuMTUiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJJTCDwn4eu8J+HsSB8IEBSYXlkaWthbHggfCAyMTk0MTQifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-il7994.shopingggg.ir:19999#IL 🇮🇱 | @Raydikalx | B802AA
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#IL 🇮🇱 | @Raydikalx | 0C2009
+vmess://eyJ2IjoiMiIsInBzIjoiSUwg8J+HrvCfh7EgfCBAUmF5ZGlrYWx4IHwgMjE5NDE0IiwiYWRkIjoiNzkuMTc2LjI1NS4xNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==

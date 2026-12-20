@@ -9,4 +9,4 @@
 # note: this is where the SERVER is, not necessarily where your traffic exits
 vmess://eyJhZGQiOiI4Mi40Ny4xNzkuMjQiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMTM3MSwicHMiOiJHUiDwn4es8J+HtyB8IEBSYXlkaWthbHggfCBFNDk3Q0MiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiR1Ig8J+HrPCfh7cgfCBAUmF5ZGlrYWx4IHwgRTQ5N0NDIn0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GR 🇬🇷 | @Raydikalx | 5DEA48
-vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&security=reality&sid=94acb54627612d43&sni=www.cloudflare.com&type=raw#GR 🇬🇷 | @Raydikalx | C82D7F
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.25:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GR 🇬🇷 | @Raydikalx | D450AA

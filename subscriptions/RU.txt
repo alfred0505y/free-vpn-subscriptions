@@ -1,0 +1,15 @@
+#profile-title: @Raydikalx — RUSSIA (RU)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — RUSSIA (RU) — 6 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&fp=chrome&security=reality&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7#RU 🇷🇺 | @Raydikalx | D1DB04
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&fp=chrome&security=reality&pbk=nCJFRlIrId9N0S4RY5ju3gXPdX1CZTvJ72IfvGpzZiY&sid=4341d6b057e99954#RU 🇷🇺 | @Raydikalx | 8595FC
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#RU 🇷🇺 | @Raydikalx | 87FD1A
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@leviko-ru8202.shopingggg.ir:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#RU 🇷🇺 | @Raydikalx | A9F48D
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#RU 🇷🇺 | @Raydikalx | 709800
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#RU 🇷🇺 | @Raydikalx | 6676D2

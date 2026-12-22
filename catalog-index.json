@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:32:39Z",
+  "generated_at": "2026-12-22T10:53:56Z",
   "source": "verified",
   "criterion": "passed a real proxied request in ALL L3 rounds",
   "location_method": "GeoIP (DB-IP Country Lite) on the server's network address",
@@ -9,7 +9,7 @@
       "name": "United States",
       "code": "US",
       "flag": "🇺🇸",
-      "count": 1486
+      "count": 1305
     },
     {
       "file": "Countries/United_Kingdom.txt",
@@ -23,167 +23,111 @@
       "name": "Germany",
       "code": "DE",
       "flag": "🇩🇪",
-      "count": 184
+      "count": 170
     },
     {
       "file": "Countries/Canada.txt",
       "name": "Canada",
       "code": "CA",
       "flag": "🇨🇦",
-      "count": 141
-    },
-    {
-      "file": "Countries/Japan.txt",
-      "name": "Japan",
-      "code": "JP",
-      "flag": "🇯🇵",
-      "count": 110
+      "count": 114
     },
     {
       "file": "Countries/The_Netherlands.txt",
       "name": "The Netherlands",
       "code": "NL",
       "flag": "🇳🇱",
-      "count": 109
+      "count": 111
     },
     {
       "file": "Countries/France.txt",
       "name": "France",
       "code": "FR",
       "flag": "🇫🇷",
-      "count": 99
+      "count": 85
     },
     {
       "file": "Countries/Singapore.txt",
       "name": "Singapore",
       "code": "SG",
       "flag": "🇸🇬",
-      "count": 87
-    },
-    {
-      "file": "Countries/Belgium.txt",
-      "name": "Belgium",
-      "code": "BE",
-      "flag": "🇧🇪",
-      "count": 75
+      "count": 78
     },
     {
       "file": "Countries/Switzerland.txt",
       "name": "Switzerland",
       "code": "CH",
       "flag": "🇨🇭",
-      "count": 74
+      "count": 70
+    },
+    {
+      "file": "Countries/Belgium.txt",
+      "name": "Belgium",
+      "code": "BE",
+      "flag": "🇧🇪",
+      "count": 69
+    },
+    {
+      "file": "Countries/Japan.txt",
+      "name": "Japan",
+      "code": "JP",
+      "flag": "🇯🇵",
+      "count": 63
     },
     {
       "file": "Countries/Sweden.txt",
       "name": "Sweden",
       "code": "SE",
       "flag": "🇸🇪",
-      "count": 64
-    },
-    {
-      "file": "Countries/Spain.txt",
-      "name": "Spain",
-      "code": "ES",
-      "flag": "🇪🇸",
-      "count": 48
+      "count": 61
     },
     {
       "file": "Countries/Italy.txt",
       "name": "Italy",
       "code": "IT",
       "flag": "🇮🇹",
-      "count": 42
+      "count": 48
     },
     {
-      "file": "Countries/South_Korea.txt",
-      "name": "South Korea",
-      "code": "KR",
-      "flag": "🇰🇷",
-      "count": 35
-    },
-    {
-      "file": "Countries/Finland.txt",
-      "name": "Finland",
-      "code": "FI",
-      "flag": "🇫🇮",
-      "count": 22
+      "file": "Countries/Spain.txt",
+      "name": "Spain",
+      "code": "ES",
+      "flag": "🇪🇸",
+      "count": 45
     },
     {
       "file": "Countries/Hong_Kong.txt",
       "name": "Hong Kong",
       "code": "HK",
       "flag": "🇭🇰",
-      "count": 22
+      "count": 21
     },
     {
       "file": "Countries/Austria.txt",
       "name": "Austria",
       "code": "AT",
       "flag": "🇦🇹",
-      "count": 19
+      "count": 20
+    },
+    {
+      "file": "Countries/Finland.txt",
+      "name": "Finland",
+      "code": "FI",
+      "flag": "🇫🇮",
+      "count": 17
     },
     {
       "file": "Countries/Poland.txt",
       "name": "Poland",
       "code": "PL",
       "flag": "🇵🇱",
-      "count": 17
-    },
-    {
-      "file": "Countries/Estonia.txt",
-      "name": "Estonia",
-      "code": "EE",
-      "flag": "🇪🇪",
-      "count": 16
-    },
-    {
-      "file": "Countries/Kazakhstan.txt",
-      "name": "Kazakhstan",
-      "code": "KZ",
-      "flag": "🇰🇿",
-      "count": 16
-    },
-    {
-      "file": "Countries/Turkey.txt",
-      "name": "Turkey",
-      "code": "TR",
-      "flag": "🇹🇷",
-      "count": 16
-    },
-    {
-      "file": "Countries/India.txt",
-      "name": "India",
-      "code": "IN",
-      "flag": "🇮🇳",
       "count": 14
-    },
-    {
-      "file": "Countries/Australia.txt",
-      "name": "Australia",
-      "code": "AU",
-      "flag": "🇦🇺",
-      "count": 13
-    },
-    {
-      "file": "Countries/Latvia.txt",
-      "name": "Latvia",
-      "code": "LV",
-      "flag": "🇱🇻",
-      "count": 13
     },
     {
       "file": "Countries/Luxembourg.txt",
       "name": "Luxembourg",
       "code": "LU",
       "flag": "🇱🇺",
-      "count": 12
-    },
-    {
-      "file": "Countries/Turkmenistan.txt",
-      "name": "Turkmenistan",
-      "code": "TM",
-      "flag": "🇹🇲",
       "count": 12
     },
     {
@@ -201,6 +145,13 @@
       "count": 11
     },
     {
+      "file": "Countries/Slovakia.txt",
+      "name": "Slovakia",
+      "code": "SK",
+      "flag": "🇸🇰",
+      "count": 11
+    },
+    {
       "file": "Countries/Iceland.txt",
       "name": "Iceland",
       "code": "IS",
@@ -208,32 +159,18 @@
       "count": 10
     },
     {
-      "file": "Countries/Mexico.txt",
-      "name": "Mexico",
-      "code": "MX",
-      "flag": "🇲🇽",
+      "file": "Countries/Turkmenistan.txt",
+      "name": "Turkmenistan",
+      "code": "TM",
+      "flag": "🇹🇲",
       "count": 10
     },
     {
-      "file": "Countries/Romania.txt",
-      "name": "Romania",
-      "code": "RO",
-      "flag": "🇷🇴",
-      "count": 10
-    },
-    {
-      "file": "Countries/Slovakia.txt",
-      "name": "Slovakia",
-      "code": "SK",
-      "flag": "🇸🇰",
-      "count": 10
-    },
-    {
-      "file": "Countries/Tajikistan.txt",
-      "name": "Tajikistan",
-      "code": "TJ",
-      "flag": "🇹🇯",
-      "count": 10
+      "file": "Countries/Latvia.txt",
+      "name": "Latvia",
+      "code": "LV",
+      "flag": "🇱🇻",
+      "count": 9
     },
     {
       "file": "Countries/Moldova.txt",
@@ -243,25 +180,46 @@
       "count": 9
     },
     {
+      "file": "Countries/Mexico.txt",
+      "name": "Mexico",
+      "code": "MX",
+      "flag": "🇲🇽",
+      "count": 9
+    },
+    {
+      "file": "Countries/Tajikistan.txt",
+      "name": "Tajikistan",
+      "code": "TJ",
+      "flag": "🇹🇯",
+      "count": 9
+    },
+    {
+      "file": "Countries/Turkey.txt",
+      "name": "Turkey",
+      "code": "TR",
+      "flag": "🇹🇷",
+      "count": 9
+    },
+    {
+      "file": "Countries/Romania.txt",
+      "name": "Romania",
+      "code": "RO",
+      "flag": "🇷🇴",
+      "count": 8
+    },
+    {
       "file": "Countries/Argentina.txt",
       "name": "Argentina",
       "code": "AR",
       "flag": "🇦🇷",
-      "count": 8
+      "count": 7
     },
     {
       "file": "Countries/Bulgaria.txt",
       "name": "Bulgaria",
       "code": "BG",
       "flag": "🇧🇬",
-      "count": 8
-    },
-    {
-      "file": "Countries/Brazil.txt",
-      "name": "Brazil",
-      "code": "BR",
-      "flag": "🇧🇷",
-      "count": 8
+      "count": 7
     },
     {
       "file": "Countries/Egypt.txt",
@@ -271,24 +229,10 @@
       "count": 7
     },
     {
-      "file": "Countries/Ireland.txt",
-      "name": "Ireland",
-      "code": "IE",
-      "flag": "🇮🇪",
-      "count": 7
-    },
-    {
-      "file": "Countries/Lithuania.txt",
-      "name": "Lithuania",
-      "code": "LT",
-      "flag": "🇱🇹",
-      "count": 7
-    },
-    {
-      "file": "Countries/Philippines.txt",
-      "name": "Philippines",
-      "code": "PH",
-      "flag": "🇵🇭",
+      "file": "Countries/India.txt",
+      "name": "India",
+      "code": "IN",
+      "flag": "🇮🇳",
       "count": 7
     },
     {
@@ -299,10 +243,38 @@
       "count": 7
     },
     {
+      "file": "Countries/Estonia.txt",
+      "name": "Estonia",
+      "code": "EE",
+      "flag": "🇪🇪",
+      "count": 6
+    },
+    {
+      "file": "Countries/Indonesia.txt",
+      "name": "Indonesia",
+      "code": "ID",
+      "flag": "🇮🇩",
+      "count": 6
+    },
+    {
+      "file": "Countries/Ireland.txt",
+      "name": "Ireland",
+      "code": "IE",
+      "flag": "🇮🇪",
+      "count": 6
+    },
+    {
       "file": "Countries/Israel.txt",
       "name": "Israel",
       "code": "IL",
       "flag": "🇮🇱",
+      "count": 6
+    },
+    {
+      "file": "Countries/Lithuania.txt",
+      "name": "Lithuania",
+      "code": "LT",
+      "flag": "🇱🇹",
       "count": 6
     },
     {
@@ -327,6 +299,20 @@
       "count": 6
     },
     {
+      "file": "Countries/Australia.txt",
+      "name": "Australia",
+      "code": "AU",
+      "flag": "🇦🇺",
+      "count": 5
+    },
+    {
+      "file": "Countries/Brazil.txt",
+      "name": "Brazil",
+      "code": "BR",
+      "flag": "🇧🇷",
+      "count": 5
+    },
+    {
       "file": "Countries/Denmark.txt",
       "name": "Denmark",
       "code": "DK",
@@ -341,10 +327,10 @@
       "count": 5
     },
     {
-      "file": "Countries/Indonesia.txt",
-      "name": "Indonesia",
-      "code": "ID",
-      "flag": "🇮🇩",
+      "file": "Countries/Philippines.txt",
+      "name": "Philippines",
+      "code": "PH",
+      "flag": "🇵🇭",
       "count": 5
     },
     {
@@ -355,10 +341,10 @@
       "count": 5
     },
     {
-      "file": "Countries/Russia.txt",
-      "name": "Russia",
-      "code": "RU",
-      "flag": "🇷🇺",
+      "file": "Countries/Ukraine.txt",
+      "name": "Ukraine",
+      "code": "UA",
+      "flag": "🇺🇦",
       "count": 5
     },
     {
@@ -376,17 +362,10 @@
       "count": 4
     },
     {
-      "file": "Countries/Iran.txt",
-      "name": "Iran",
-      "code": "IR",
-      "flag": "🇮🇷",
-      "count": 4
-    },
-    {
-      "file": "Countries/Sri_Lanka.txt",
-      "name": "Sri Lanka",
-      "code": "LK",
-      "flag": "🇱🇰",
+      "file": "Countries/South_Korea.txt",
+      "name": "South Korea",
+      "code": "KR",
+      "flag": "🇰🇷",
       "count": 4
     },
     {
@@ -397,13 +376,6 @@
       "count": 4
     },
     {
-      "file": "Countries/Malaysia.txt",
-      "name": "Malaysia",
-      "code": "MY",
-      "flag": "🇲🇾",
-      "count": 4
-    },
-    {
       "file": "Countries/Nigeria.txt",
       "name": "Nigeria",
       "code": "NG",
@@ -411,24 +383,31 @@
       "count": 4
     },
     {
-      "file": "Countries/Vietnam.txt",
-      "name": "Vietnam",
-      "code": "VN",
-      "flag": "🇻🇳",
+      "file": "Countries/Peru.txt",
+      "name": "Peru",
+      "code": "PE",
+      "flag": "🇵🇪",
       "count": 4
     },
     {
-      "file": "Countries/United_Arab_Emirates.txt",
-      "name": "United Arab Emirates",
-      "code": "AE",
-      "flag": "🇦🇪",
-      "count": 3
+      "file": "Countries/Russia.txt",
+      "name": "Russia",
+      "code": "RU",
+      "flag": "🇷🇺",
+      "count": 4
     },
     {
       "file": "Countries/Colombia.txt",
       "name": "Colombia",
       "code": "CO",
       "flag": "🇨🇴",
+      "count": 3
+    },
+    {
+      "file": "Countries/Greece.txt",
+      "name": "Greece",
+      "code": "GR",
+      "flag": "🇬🇷",
       "count": 3
     },
     {
@@ -439,46 +418,25 @@
       "count": 3
     },
     {
-      "file": "Countries/Peru.txt",
-      "name": "Peru",
-      "code": "PE",
-      "flag": "🇵🇪",
+      "file": "Countries/Sri_Lanka.txt",
+      "name": "Sri Lanka",
+      "code": "LK",
+      "flag": "🇱🇰",
       "count": 3
     },
     {
-      "file": "Countries/Ukraine.txt",
-      "name": "Ukraine",
-      "code": "UA",
-      "flag": "🇺🇦",
-      "count": 3
-    },
-    {
-      "file": "Countries/Greece.txt",
-      "name": "Greece",
-      "code": "GR",
-      "flag": "🇬🇷",
+      "file": "Countries/United_Arab_Emirates.txt",
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "flag": "🇦🇪",
       "count": 2
     },
     {
-      "file": "Countries/Niger.txt",
-      "name": "Niger",
-      "code": "NE",
-      "flag": "🇳🇪",
+      "file": "Countries/Vietnam.txt",
+      "name": "Vietnam",
+      "code": "VN",
+      "flag": "🇻🇳",
       "count": 2
-    },
-    {
-      "file": "Countries/Belarus.txt",
-      "name": "Belarus",
-      "code": "BY",
-      "flag": "🇧🇾",
-      "count": 1
-    },
-    {
-      "file": "Countries/China.txt",
-      "name": "China",
-      "code": "CN",
-      "flag": "🇨🇳",
-      "count": 1
     },
     {
       "file": "Countries/Myanmar.txt",
@@ -488,10 +446,10 @@
       "count": 1
     },
     {
-      "file": "Countries/Puerto_Rico.txt",
-      "name": "Puerto Rico",
-      "code": "PR",
-      "flag": "🇵🇷",
+      "file": "Countries/Niger.txt",
+      "name": "Niger",
+      "code": "NE",
+      "flag": "🇳🇪",
       "count": 1
     },
     {
@@ -503,8 +461,8 @@
     }
   ],
   "stats": {
-    "countries": 71,
-    "configs": 3201,
+    "countries": 65,
+    "configs": 2784,
     "min_per_country": 1
   }
 }

@@ -3,8 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 1 configs
+# @Raydikalx — RUSSIA (RU) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://82bcaccb-af22-4c66-805b-52f6c975c8d1@45.130.42.227:443?type=xhttp&security=reality&encryption=none&sni=gta6streams.online&fp=firefox&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&path=%2F6ceb7a618276%2Fb3217081&host=gta6streams.online&mode=auto#RU 🇷🇺 | @Raydikalx | EC27C9
 vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?encryption=none&type=xhttp&security=reality&path=%2F7e6832bf8692178f8ac368a3&host=us1.larp.k.vu&mode=auto&sni=us1.larp.k.vu&fp=chrome&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de#RU 🇷🇺 | @Raydikalx | 663936

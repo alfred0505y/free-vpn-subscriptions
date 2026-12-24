@@ -1,0 +1,10 @@
+#profile-title: @Raydikalx — ARMENIA (AM)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — ARMENIA (AM) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
+# note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://d00b928b-d6d2-4233-9476-73376878dfe7@178.160.229.116:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=page.reservps.online&pbk=wxBAhNgGKmjVGUOAZZidsASnO8KswK2M5Zf_-r5GviU&sid=22e0ad446650ba37&fp=chrome#AM 🇦🇲 | @Raydikalx | 906C33

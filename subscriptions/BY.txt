@@ -7,4 +7,4 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://c009221d-2569-4db8-9a19-1e62fd6f918c@152.89.244.169:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=152.89.244.169&fp=firefox&pbk=hWNzSn3W7aaGxEB9z0tN9HfHY1_CV4-7B89ko0Mk3RA&sid=5e503fd006482f60#BY 🇧🇾 | @Raydikalx | 68FDB7
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#BY 🇧🇾 | @Raydikalx | 762E04

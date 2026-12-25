@@ -3,16 +3,14 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — UKRAINE (UA) — 9 configs
+# @Raydikalx — UKRAINE (UA) — 7 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
 vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&security=reality&sid=7c6ddbd9d5a814ad&sni=www.cloudflare.com&type=tcp#UA 🇺🇦 | @Raydikalx | 32D22C
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.18:19999#UA 🇺🇦 | @Raydikalx | 19AF12
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.94.237.18:19999#UA 🇺🇦 | @Raydikalx | 19AF12
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.9:19999#UA 🇺🇦 | @Raydikalx | 02804A
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@143.244.46.241:19999#UA 🇺🇦 | @Raydikalx | 60F3CD
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#UA 🇺🇦 | @Raydikalx | 1FCA8C
+vmess://eyJ2IjpudWxsLCJwcyI6IlVBIPCfh7rwn4emIHwgQFJheWRpa2FseCB8IDU1RUQ5MSIsImFkZCI6IjE3OC45NC4yMzcuOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJVQSDwn4e68J+HpiB8IEBSYXlkaWthbHggfCA1NUVEOTEifQ==
 vmess://eyJ2IjpudWxsLCJwcyI6IlVBIPCfh7rwn4emIHwgQFJheWRpa2FseCB8IDdDQkMxNyIsImFkZCI6IjE3OC45NC4yMzcuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiVUEg8J+HuvCfh6YgfCBAUmF5ZGlrYWx4IHwgN0NCQzE3In0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?flow=xtls-rprx-vision&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&host=&fp=chrome&headerType=none&sni=cloudflare.com&type=tcp&security=reality#UA 🇺🇦 | @Raydikalx | F47751
-vmess://eyJ2IjpudWxsLCJwcyI6IlVBIPCfh7rwn4emIHwgQFJheWRpa2FseCB8IDU1RUQ5MSIsImFkZCI6IjE3OC45NC4yMzcuOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJVQSDwn4e68J+HpiB8IEBSYXlkaWthbHggfCA1NUVEOTEifQ==
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#UA 🇺🇦 | @Raydikalx | 1FCA8C
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#UA 🇺🇦 | @Raydikalx | 1F1EF2

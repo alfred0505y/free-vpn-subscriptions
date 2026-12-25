@@ -3,9 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 2 configs
+# @Raydikalx — RUSSIA (RU) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://82bcaccb-af22-4c66-805b-52f6c975c8d1@45.130.42.227:443?type=xhttp&security=reality&encryption=none&sni=gta6streams.online&fp=firefox&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&path=%2F6ceb7a618276%2Fb3217081&host=gta6streams.online&mode=auto#RU 🇷🇺 | @Raydikalx | EC27C9
+vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@46.17.45.169:443?flow=xtls-rprx-vision&security=reality&sni=ru4.fghy27.top&fp=firefox&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&sid=bda91e052efe830f&allowInsecure=0#RU 🇷🇺 | @Raydikalx | E62CD0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@31.77.143.194:41697#RU 🇷🇺 | @Raydikalx | E56D8E
+vless://0c89122e-8757-4e76-bae2-c3b47d581b53@109.237.99.146:8488?flow=xtls-rprx-vision&security=reality&sni=ra12m.static-s3.org&fp=edge&pbk=jy674vgCO_Zs-y_nCZX0zbfjnyRXt8dWjYL6YzfJP0Y&sid=b06e04526c582835#RU 🇷🇺 | @Raydikalx | 6EB559
+vless://ba8e6a4f-6b9c-4f79-8464-0f76687d90e7@5.175.138.217:443?encryption=none&fp=qq&path=/mp3/all&security=tls&sni=ru.radiopult.net&type=ws#RU 🇷🇺 | @Raydikalx | 608C35
 vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?encryption=none&type=xhttp&security=reality&path=%2F7e6832bf8692178f8ac368a3&host=us1.larp.k.vu&mode=auto&sni=us1.larp.k.vu&fp=chrome&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de#RU 🇷🇺 | @Raydikalx | 663936
+vless://126e2c5f-20ab-4d85-8255-0dc90a39a08d@82.147.74.6:443?mode=packet-up&path=%2Fapi%2Fmedia%2F8f2945f2e3ff&security=tls&encryption=none&extra=%7B%22xmux%22%3A+%7B%22cMaxReuseTimes%22%3A+%2232-64%22%2C+%22maxConnections%22%3A+%226%22%2C+%22hMaxReusableSecs%22%3A+%22120-240%22%7D%2C+%22xPaddingKey%22%3A+%22_dc%22%2C+%22uplinkDataKey%22%3A+%22x-edge-data%22%2C+%22xPaddingBytes%22%3A+%22100-1000%22%2C+%22xPaddingHeader%22%3A+%22X-Cache%22%2C+%22xPaddingMethod%22%3A+%22tokenish%22%2C+%22uplinkHTTPMethod%22%3A+%22GET%22%2C+%22xPaddingObfsMode%22%3A+true%2C+%22xPaddingPlacement%22%3A+%22queryInHeader%22%2C+%22scMaxEachPostBytes%22%3A+%228193%22%2C+%22uplinkDataPlacement%22%3A+%22header%22%2C+%22scMinPostsIntervalMs%22%3A+%2210%22%7D&insecure=0&host=cdn-3.musicboss.eu&fp=firefox&type=xhttp&allowInsecure=0&sni=cdn-3.musicboss.eu#RU 🇷🇺 | @Raydikalx | F55856

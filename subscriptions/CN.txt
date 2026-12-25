@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — U S VIRGIN ISLANDS (VI)
+#profile-title: @Raydikalx — CHINA (CN)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — U S VIRGIN ISLANDS (VI) — 1 configs
+# @Raydikalx — CHINA (CN) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://0c89122e-8757-4e76-bae2-c3b47d581b53@2.27.26.151:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&sni=aq-1.global-cdn.org#VI 🇻🇮 | @Raydikalx | 30DF97
+vmess://eyJhZGQiOiIxMjAuNDguMTMzLjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzI3MzkwMDctMGI0NS00Nzk5LThjOGYtNjMyNjU5NjVkOTI2IiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOiIxMDA4NiIsInBzIjoiQ04g8J+HqPCfh7MgfCBAUmF5ZGlrYWx4IHwgNjA5NDk4Iiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9

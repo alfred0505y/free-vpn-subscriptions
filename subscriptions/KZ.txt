@@ -7,7 +7,7 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#KZ 🇰🇿 | @Raydikalx | AF4C4B
-vless://0c1bf4e8-561b-4aff-818a-1ca047e1f3a1@168.113.128.70:20107?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=giantbarrel.net&type=tcp#KZ 🇰🇿 | @Raydikalx | RU➜KZ F10F16
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@94.247.134.140:443?flow=xtls-rprx-vision&security=reality&sni=kz.aether-runet.top&fp=firefox&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266#KZ 🇰🇿 | @Raydikalx | 4FA7B5
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2,http/1.1&fp=chrome#KZ 🇰🇿 | @Raydikalx | AF4C4B
+vmess://eyJ2IjoiMiIsInBzIjoiS1og8J+HsPCfh78gfCBAUmF5ZGlrYWx4IHwgNkRCQTlBIiwiYWRkIjoiM2gta2F6YWtoc3RhbjEuMDl2cG4uY29tIiwicG9ydCI6IjgwIiwiaWQiOiI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiL3ZtZXNzLyIsImhvc3QiOiIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20ifQ==
 vless://4c018719-1e11-4611-85e2-be014c49c0e1@94.183.203.83:28444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&pbk=BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU&sid=373928dc545b3236&fp=firefox&type=tcp#KZ 🇰🇿 | @Raydikalx | 34E8BC

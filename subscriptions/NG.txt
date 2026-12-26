@@ -3,12 +3,20 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — NIGERIA (NG) — 5 configs
+# @Raydikalx — NIGERIA (NG) — 13 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@szk8zux2e.szf-797q4z0thq1j-node.552213.xyz:32105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#NG 🇳🇬 | @Raydikalx | BF5F60
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@xz16yg7qe.szf-797q4z0thq1j-node.552213.xyz:32105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#NG 🇳🇬 | @Raydikalx | A63BF1
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@hmi6964we.szf-797q4z0thq1j-node.552213.xyz:32105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#NG 🇳🇬 | @Raydikalx | CE1AF6
+vless://55bd4521-3f45-4749-9855-6f37d0140984@b99f90x.es2.hopnode.icu:443?security=reality&sni=b99f90x.es2.hopnode.icu&fp=chrome&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&type=xhttp&path=/1ea3c31d6df9&mode=auto&packetEncoding=xudp&encryption=none#NG 🇳🇬 | @Raydikalx | 5430EB
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.9:19999#NG 🇳🇬 | @Raydikalx | 955D4E
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.18:19999#NG 🇳🇬 | @Raydikalx | 6407C4
-vmess://eyJ2IjoiMiIsInBzIjoiTkcg8J+Hs/Cfh6wgfCBAUmF5ZGlrYWx4IHwgNENDRTExIiwiYWRkIjoiMzEuNTcuOTguNiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
 vmess://eyJ2IjoiMiIsInBzIjoiTkcg8J+Hs/Cfh6wgfCBAUmF5ZGlrYWx4IHwgNjMxOUEyIiwiYWRkIjoiMzEuNTcuOTguMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#NG 🇳🇬 | @Raydikalx | 2C6D3C
+vmess://eyJ2IjoiMiIsInBzIjoiTkcg8J+Hs/Cfh6wgfCBAUmF5ZGlrYWx4IHwgNENDRTExIiwiYWRkIjoiMzEuNTcuOTguNiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#NG 🇳🇬 | @Raydikalx | 395F4F
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&security=reality&sid=495b02e4ce9bacd3&sni=da1c91t.es2.hopnode.icu&type=tcp#NG 🇳🇬 | @Raydikalx | 295085
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?flow=xtls-rprx-vision&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&security=reality&sid=495b02e4ce9bacd3&sni=da1c91t.es2.hopnode.icu&type=tcp#NG 🇳🇬 | @Raydikalx | CDC083
+vless://55bd4521-3f45-4749-9855-6f37d0140984@da1c91t.es2.hopnode.icu:443?security=reality&sni=da1c91t.es2.hopnode.icu&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#NG 🇳🇬 | @Raydikalx | 50B988
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none#NG 🇳🇬 | @Raydikalx | CA94AF

@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — MYANMAR (MM) — 1 configs
+# @Raydikalx — MYANMAR (MM) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vmess://eyJhZGQiOiIxNTguMTczLjI0Ni45OCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTEzNzEiLCJwcyI6Ik1NIPCfh7Lwn4eyIHwgQFJheWRpa2FseCB8IDFDNjdENCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@jrynow6ze.szf-797q4z0thq1j-node.552213.xyz:17105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#MM 🇲🇲 | @Raydikalx | 176445
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@ptogn3ide.szf-797q4z0thq1j-node.552213.xyz:17105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#MM 🇲🇲 | @Raydikalx | 257883
+vmess://eyJhZGQiOiIxNTguMTczLjI0Ni45OCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJNTSDwn4ey8J+HsiB8IEBSYXlkaWthbHggfCAxQzY3RDQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiTU0g8J+HsvCfh7IgfCBAUmF5ZGlrYWx4IHwgMUM2N0Q0Iiwic2N5IjoiYXV0byJ9

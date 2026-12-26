@@ -3,14 +3,12 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ARGENTINA (AR) — 7 configs
+# @Raydikalx — ARGENTINA (AR) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://a4a951b9-901d-4db8-8a7d-6df82c4b5c23@172.67.79.160:2087?host=cvhpyn.pages.dev&path=/fp%3Dchrome&security=tls&sni=cvhpyn.pages.dev&type=ws#AR 🇦🇷 | @Raydikalx | 8E60E1
-vless://7b102311-43fd-4e8f-877e-8090623c101d@45.142.120.54:443?fp=chrome&host=vp58.cc.cd&security=tls&sni=vp58.cc.cd&type=ws#AR 🇦🇷 | @Raydikalx | C755F5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#AR 🇦🇷 | @Raydikalx | 11F19C
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.9:19999#AR 🇦🇷 | @Raydikalx | 52B663
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#AR 🇦🇷 | @Raydikalx | 11AD94
-vmess://eyJ2IjoiMiIsInBzIjoiQVIg8J+HpvCfh7cgfCBAUmF5ZGlrYWx4IHwgM0RBRkRFIiwiYWRkIjoiODkuNDAuMTY2LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#AR 🇦🇷 | @Raydikalx | 11F19C
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#AR 🇦🇷 | @Raydikalx | 11AD94
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#AR 🇦🇷 | @Raydikalx | A79DFD
+vmess://eyJhZGQiOiI4OS40MC4xNjYuNiIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjExMzcxLCJwcyI6IkFSIPCfh6bwn4e3IHwgQFJheWRpa2FseCB8IDNEQUZERSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsIm5hbWUiOiJBUiDwn4em8J+HtyB8IEBSYXlkaWthbHggfCAzREFGREUifQ==

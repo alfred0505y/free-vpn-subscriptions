@@ -3,15 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — KAZAKHSTAN (KZ) — 8 configs
+# @Raydikalx — KAZAKHSTAN (KZ) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad&sni=kz.pink-service.ru#KZ 🇰🇿 | @Raydikalx | 00D4A9
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&type=tcp&sni=kz.pink-service.ru&fp=firefox&flow=xtls-rprx-vision&sid=86b80f1e713a33ad&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0#KZ 🇰🇿 | @Raydikalx | 00D4A9
 vmess://eyJhZGQiOiI4OS40NC4xOTMuNTIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiMzQ0MTcyMTAtZmRkNy00MTY4LWY5OWYtOWI2OGU4ODc0YTdkIiwibmFtZSI6IktaIPCfh7Dwn4e/IHwgQFJheWRpa2FseCB8IDc4QTU1MCIsIm5ldCI6IndzIiwicGF0aCI6Ii83Nzg4L3NlY3JldCIsInBvcnQiOjQ0MywicHMiOiJLWiDwn4ew8J+HvyB8IEBSYXlkaWthbHggfCA3OEE1NTAiLCJzY3kiOiJhdXRvIiwic25pIjoiemhvbmd5YS5nbG55aGxnYy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vless://c820367c-e400-4c65-b9a2-a9799db7fe63@93.183.87.121:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=quartz-heron.cdn.cachefleet.com&fp=firefox&pbk=qW8UIkS9M8F1BjbAa6Ih1kNL5hkTRDp_DZ5TEpyyIFs#KZ 🇰🇿 | @Raydikalx | 4BECDB
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@94.247.134.140:443?flow=xtls-rprx-vision&security=reality&sni=kz.aether-runet.top&fp=firefox&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266#KZ 🇰🇿 | @Raydikalx | 4FA7B5
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&fp=chrome#KZ 🇰🇿 | @Raydikalx | CFEE11
-vless://4c018719-1e11-4611-85e2-be014c49c0e1@94.183.203.83:28444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&pbk=BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU&sid=373928dc545b3236&fp=firefox&type=tcp#KZ 🇰🇿 | @Raydikalx | 34E8BC
-vmess://eyJhZGQiOiIzOC4xMDcuMjM0LjU3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLCJpZCI6IjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJLWiDwn4ew8J+HvyB8IEBSYXlkaWthbHggfCBBRTI3NEQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicG9ydCI6ODAsInBzIjoiS1og8J+HsPCfh78gfCBAUmF5ZGlrYWx4IHwgQUUyNzREIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#KZ 🇰🇿 | @Raydikalx | E0FF46
+vmess://eyJhZGQiOiIzOC4xMDcuMjM0LjU3IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoidmliZXIuY29tIiwiaWQiOiI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMiLCJuYW1lIjoiS1og8J+HsPCfh78gfCBAUmF5ZGlrYWx4IHwgRDBCREM5IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOjgwLCJwcyI6IktaIPCfh7Dwn4e/IHwgQFJheWRpa2FseCB8IEQwQkRDOSIsInNjeSI6ImF1dG8iLCJzbmkiOm51bGwsInRscyI6Im5vbmUiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==

@@ -3,16 +3,18 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — INDONESIA (ID) — 9 configs
+# @Raydikalx — INDONESIA (ID) — 11 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.hk:443?type=ws&security=tls&fp=chrome&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#ID 🇮🇩 | @Raydikalx | 613BD7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#ID 🇮🇩 | @Raydikalx | 27035F
+vless://3b01a777-55e7-49f6-8637-d94ee69607c6@104.21.9.150:443?fp=chrome&host=kozel.cc.cd&packetEncoding=xudp&path=/118.151.222.66%3D17317fp%3Dchrome&security=tls&sni=kozel.cc.cd&type=ws#ID 🇮🇩 | @Raydikalx | 13D0C8
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.64.145.110:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#ID 🇮🇩 | @Raydikalx | 084CAA
+vmess://eyJhZGQiOiI4Ny4yMjkuNDguOCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTI3MCIsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgMDUwNjE0Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJhZGQiOiI4Ny4yMjkuNDguMTUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IklEIPCfh67wn4epIHwgQFJheWRpa2FseCB8IEZBQUNFQiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#ID 🇮🇩 | @Raydikalx | F59190
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguNiIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMTM3MSIsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgNTIzRjA3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vmess://eyJhZGQiOiI4Ny4yMjkuNDguOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgMUE2NzZFIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgMUE2NzZFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#ID 🇮🇩 | @Raydikalx | 770C34
-vmess://eyJ2IjoiMiIsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgRkFBQ0VCIiwiYWRkIjoiODcuMjI5LjQ4LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
-vmess://eyJ2IjoiMiIsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgQ0U0MkJGIiwiYWRkIjoiODcuMjI5LjQ4LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#ID 🇮🇩 | @Raydikalx | 27035F
+vmess://eyJhZGQiOiI4Ny4yMjkuNDguMTciLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiSUQg8J+HrvCfh6kgfCBAUmF5ZGlrYWx4IHwgQ0U0MkJGIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vless://d50a4001-5263-4e79-be17-9a8e39aa2bcc@23.27.98.35:443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=ins.burmy.xyz&type=tcp#ID 🇮🇩 | @Raydikalx | CAD7F2
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.229.48.9:19999#ID 🇮🇩 | @Raydikalx | 661DD0
+vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?security=tls&type=ws&path=%2F118.151.222.66%3D17317&host=kozel.cc.cd&packetEncoding=xudp&sni=kozel.cc.cd&fp=chrome#ID 🇮🇩 | @Raydikalx | D47A14

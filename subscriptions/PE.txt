@@ -3,11 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — PERU (PE) — 6 configs
+# @Raydikalx — PERU (PE) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@16.162.137.159:34105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is#PE 🇵🇪 | @Raydikalx | 960780
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.13.9:19999#PE 🇵🇪 | @Raydikalx | 143604
 vmess://eyJ2IjoiMiIsInBzIjoiUEUg8J+HtfCfh6ogfCBAUmF5ZGlrYWx4IHwgOTA5NUFDIiwiYWRkIjoiODIuNDcuMTMuMTciLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiYWxwbiI6IiIsImZwIjoiIiwibmFtZSI6IlBFIPCfh7Xwn4eqIHwgQFJheWRpa2FseCB8IDkwOTVBQyJ9
 vmess://eyJhZGQiOiI4Mi40Ny4xMy4xNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlBFIPCfh7Xwn4eqIHwgQFJheWRpa2FseCB8IERDRjE3NiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiUEUg8J+HtfCfh6ogfCBAUmF5ZGlrYWx4IHwgRENGMTc2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=

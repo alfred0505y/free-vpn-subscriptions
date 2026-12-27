@@ -3,8 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — UNITED ARAB EMIRATES (AE) — 1 configs
+# @Raydikalx — UNITED ARAB EMIRATES (AE) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.8:8443?security=reality&sni=res.cdn.office.net&fp=firefox&pbk=WtLZK1KyhSpI3K-R4M3sLAHWPOgGPMgkL6RneL0OfCY&type=grpc&serviceName=TunService&mode=gun&encryption=none#AE 🇦🇪 | @Raydikalx | 0E73E2
 vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d&encryption=none&type=tcp#AE 🇦🇪 | @Raydikalx | FDA6E6

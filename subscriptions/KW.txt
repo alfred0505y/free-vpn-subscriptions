@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — CAMEROON (CM)
+#profile-title: @Raydikalx — KUWAIT (KW)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — CAMEROON (CM) — 1 configs
+# @Raydikalx — KUWAIT (KW) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@gq81b4nbe.szf-797q4z0thq1j-node.552213.xyz:15105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#CM 🇨🇲 | @Raydikalx | 386859
+vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?security=reality&encryption=none&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&host=www.google.com&headerType=http&fp=chrome&spx=%2F&type=tcp&sni=www.google.com&sid=e38d74e1#KW 🇰🇼 | @Raydikalx | EAF110

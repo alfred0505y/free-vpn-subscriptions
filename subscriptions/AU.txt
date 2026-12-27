@@ -3,14 +3,15 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — AUSTRALIA (AU) — 7 configs
+# @Raydikalx — AUSTRALIA (AU) — 8 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?path=/&security=tls&encryption=none&insecure=0&host=xx.jimobenpao.com&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#AU 🇦🇺 | @Raydikalx | 81F934
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#AU 🇦🇺 | @Raydikalx | E58BD6
+vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.tw:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=firefox&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#AU 🇦🇺 | @Raydikalx | 4D24B9
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.67.161.104:443?alpn=http%2F1.1&fp=chrome&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#AU 🇦🇺 | @Raydikalx | 4A6559
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&path=%2f&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#AU 🇦🇺 | @Raydikalx | BA7202
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#AU 🇦🇺 | @Raydikalx | 0B47D7
-vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkFVIPCfh6bwn4e6IHwgQFJheWRpa2FseCB8IDAwRDJFMCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&security=reality&sid=d432fe14bbdc17f6&sni=www.cloudflare.com&type=tcp#AU 🇦🇺 | @Raydikalx | 4D86F4
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#AU 🇦🇺 | @Raydikalx | E58BD6
 vmess://eyJ2IjoiMiIsInBzIjoiQVUg8J+HpvCfh7ogfCBAUmF5ZGlrYWx4IHwgMDZFRjNFIiwiYWRkIjoiMTU4LjE3My4xOC44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws#AU 🇦🇺 | @Raydikalx | 6870FD
+vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJBVSDwn4em8J+HuiB8IEBSYXlkaWthbHggfCAwNTE1NEIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&security=reality&sid=d432fe14bbdc17f6&sni=www.cloudflare.com&type=tcp#AU 🇦🇺 | @Raydikalx | 4D86F4

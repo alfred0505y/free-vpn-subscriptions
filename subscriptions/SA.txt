@@ -7,4 +7,4 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?allowInsecure=1&flow=xtls-rprx-vision&fp=chrome&pbk=c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc&security=reality&sid=e268aaad66c7383e&sni=www.ubuntu.com&type=tcp#SA 🇸🇦 | @Raydikalx | 6B9AC0
+vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?security=reality&encryption=none&pbk=c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=e268aaad66c7383e#SA 🇸🇦 | @Raydikalx | 6B9AC0

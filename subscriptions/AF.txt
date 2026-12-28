@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — MONGOLIA (MN)
+#profile-title: @Raydikalx — AFGHANISTAN (AF)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — MONGOLIA (MN) — 1 configs
+# @Raydikalx — AFGHANISTAN (AF) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://54a84681-99f5-4cff-b42a-832746b0877d@x.jimobenpao.com:443?type=ws&security=tls&fp=chrome#MN 🇲🇳 | @Raydikalx | 3584D2
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-0&host=j8zyajexutxs.gdzliieyu01s.workers.dev&packetEncoding=xudp&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&fp=unsafe#AF 🇦🇫 | @Raydikalx | E6F904

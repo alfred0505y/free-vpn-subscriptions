@@ -1,0 +1,10 @@
+#profile-title: @Raydikalx — U S VIRGIN ISLANDS (VI)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — U S VIRGIN ISLANDS (VI) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
+# note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://708ac540-7d10-4476-9cda-8c09535b937a@2.27.26.150:443?flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335#VI 🇻🇮 | @Raydikalx | E10AE8

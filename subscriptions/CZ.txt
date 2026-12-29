@@ -7,9 +7,9 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.146.124.9:19999#CZ 🇨🇿 | @Raydikalx | 47EE93
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#CZ 🇨🇿 | @Raydikalx | 4F829D
-vmess://eyJhZGQiOiI5MS4xNDYuMTI0LjgiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMjcwLCJwcyI6IkNaIPCfh6jwn4e/IHwgQFJheWRpa2FseCB8IDQzRUVDMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsIm5hbWUiOiJDWiDwn4eo8J+HvyB8IEBSYXlkaWthbHggfCA0M0VFQzAifQ==
+vmess://eyJhZGQiOiI5MS4xNDYuMTI0LjgiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiQ1og8J+HqPCfh78gfCBAUmF5ZGlrYWx4IHwgNDNFRUMwIiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiJDWiDwn4eo8J+HvyB8IEBSYXlkaWthbHggfCA0M0VFQzAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#CZ 🇨🇿 | @Raydikalx | 17853C
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CZ 🇨🇿 | @Raydikalx | 9178E7
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#CZ 🇨🇿 | @Raydikalx | FC439E
+vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#CZ 🇨🇿 | @Raydikalx | BEFE61
+vless://2a32bb23-ba3c-4c61-a6ae-0a13bea2e347@46.28.70.173:443?&security=reality&flow=xtls-rprx-vision&pbk=AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY&sid=2c15383bd35ced09&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#CZ 🇨🇿 | @Raydikalx | 2C9BD0

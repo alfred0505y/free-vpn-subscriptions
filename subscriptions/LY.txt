@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — IRAN (IR)
+#profile-title: @Raydikalx — LIBYA (LY)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — IRAN (IR) — 1 configs
+# @Raydikalx — LIBYA (LY) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&fp=chrome&sni=v5p.sabermusic.ir&type=tcp#IR 🇮🇷 | @Raydikalx | A5B244
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?security=reality&encryption=none&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=max.ru&sid=ddb96e4b4dc953d5#LY 🇱🇾 | @Raydikalx | 2F1900

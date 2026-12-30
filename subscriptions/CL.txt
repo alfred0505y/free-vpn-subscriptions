@@ -1,10 +1,10 @@
-#profile-title: @Raydikalx — ARMENIA (AM)
+#profile-title: @Raydikalx — CHILE (CL)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — ARMENIA (AM) — 1 configs
+# @Raydikalx — CHILE (CL) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?type=xhttp&security=reality&fp=firefox&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&sid=a7df9e0cde3e1d79&sni=base.reservps.live&path=%2Fapi%2Fv1%2Ftiles&mode=packet-up&encryption=none#AM 🇦🇲 | @Raydikalx | ED80FA
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#CL 🇨🇱 | @Raydikalx | 6FA772

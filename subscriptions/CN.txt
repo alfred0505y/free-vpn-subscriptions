@@ -7,6 +7,6 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://9983627b-bb13-483d-b789-05024496a239@104.18.231.170:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=/api/v1/tjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#CN 🇨🇳 | @Raydikalx | 9530E9
+vless://9983627b-bb13-483d-b789-05024496a239@104.17.233.186:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=/api/v1/tjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#CN 🇨🇳 | @Raydikalx | 0F3A84
+vless://9983627b-bb13-483d-b789-05024496a239@190.93.244.215:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#CN 🇨🇳 | @Raydikalx | D95B28
 vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&type=ws&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&sni=tjc.ensf.top&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#CN 🇨🇳 | @Raydikalx | 138BDD
-vless://9983627b-bb13-483d-b789-05024496a239@104.17.16.73:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#CN 🇨🇳 | @Raydikalx | 69AB65

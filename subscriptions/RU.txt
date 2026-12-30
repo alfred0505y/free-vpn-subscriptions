@@ -3,10 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 3 configs
+# @Raydikalx — RUSSIA (RU) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
+vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=biliberda.spectrus.space&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox#RU 🇷🇺 | @Raydikalx | 6B5CC7
+vless://95425f57-e1f3-4389-987f-6a32599e5cfd@83.166.236.29:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=terrain.justext.space&pbk=t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE&sid=1b4606dfa74f3ab1&fp=firefox&spx=/#RU 🇷🇺 | @Raydikalx | 7A57D0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#RU 🇷🇺 | @Raydikalx | 45549E
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#RU 🇷🇺 | @Raydikalx | 7B31EF
 vmess://eyJhZGQiOiIxMzYuMTc2LjEyNC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#RU 🇷🇺 | @Raydikalx | 7B31EF
+vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&host=live.ok.ru&path=/v1&security=none&type=ws#RU 🇷🇺 | @Raydikalx | 788DD7

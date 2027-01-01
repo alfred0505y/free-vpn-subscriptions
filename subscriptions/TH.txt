@@ -3,14 +3,15 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — THAILAND (TH) — 7 configs
+# @Raydikalx — THAILAND (TH) — 8 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAUmF5ZGlrYWx4IHwgNjE1Mjc2IiwiYWRkIjoiODIuMTEwLjQ5LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
-vmess://eyJ2IjpudWxsLCJwcyI6IlRIIPCfh7nwn4etIHwgQFJheWRpa2FseCB8IEFGNDM0OSIsImFkZCI6IjgyLjExMC40OS4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlRIIPCfh7nwn4etIHwgQFJheWRpa2FseCB8IEFGNDM0OSJ9
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#TH 🇹🇭 | @Raydikalx | C8A3EC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#TH 🇹🇭 | @Raydikalx | 24D773
 vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAUmF5ZGlrYWx4IHwgOTgwQTc3IiwiYWRkIjoiODIuMTEwLjQ5LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#TH 🇹🇭 | @Raydikalx | 5BDB56
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#TH 🇹🇭 | @Raydikalx | 24D773
-vless://b44f9be6-c8e0-4cc9-8d5e-b63976d16e22@103.27.202.82:443?flow=xtls-rprx-vision&fp=random&pbk=TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw&security=reality&sid=4cb9141a44121f49&sni=www.ubuntu.com&type=tcp#TH 🇹🇭 | @Raydikalx | AF18D9
-vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#TH 🇹🇭 | @Raydikalx | 945F82
+vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAUmF5ZGlrYWx4IHwgNjE1Mjc2IiwiYWRkIjoiODIuMTEwLjQ5LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAUmF5ZGlrYWx4IHwgQUY0MzQ5IiwiYWRkIjoiODIuMTEwLjQ5LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.49.18:19999#TH 🇹🇭 | @Raydikalx | 806BE1
+vless://b44f9be6-c8e0-4cc9-8d5e-b63976d16e22@103.27.202.82:443?security=reality&encryption=none&pbk=TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=4cb9141a44121f49#TH 🇹🇭 | @Raydikalx | AF18D9

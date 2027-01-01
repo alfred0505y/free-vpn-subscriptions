@@ -3,16 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 9 configs
+# @Raydikalx — RUSSIA (RU) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?security=tls&sni=ru-366-72e2.tunel-to-russia.site&alpn=h2,http/1.1&fp=firefox&type=xhttp&host=ru-366-72e2.tunel-to-russia.site&path=/xh&mode=auto&encryption=none#RU 🇷🇺 | @Raydikalx | 90E579
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@193.111.204.15:8444?allowInsecure=0&alpn=h2%2Chttp/1.1&encryption=none&fp=firefox&host=ru-370-ebky.tunel-to-russia.site&insecure=0&mode=auto&path=/xh&security=tls&sni=ru-370-ebky.tunel-to-russia.site&type=xhttp#RU 🇷🇺 | @Raydikalx | D26B63
 vless://68e18236-7c1d-4649-b7a1-34a530e50b16@193.111.204.15:443?flow=xtls-rprx-vision&security=reality&sni=ru-370-ebky.tunel-to-russia.site&fp=firefox&pbk=uXCJpaM8kiQqEk2iUmkjUX7zr9MH6LfZbhIIm4r-MEQ&sid=b356976679db14e3#RU 🇷🇺 | @Raydikalx | C0924C
-vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:443?flow=xtls-rprx-vision&security=reality&sni=ru-366-72e2.tunel-to-russia.site&fp=firefox&pbk=XP5ncyNO7_GpzAQi8_0hck3Lb3fIsftbVTLxdNBTBEw&sid=19ffafab9ab9f800#RU 🇷🇺 | @Raydikalx | E26D86
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.124.9:19999#RU 🇷🇺 | @Raydikalx | 45549E
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#RU 🇷🇺 | @Raydikalx | E2EF90
 vmess://eyJhZGQiOiIxMzYuMTc2LjEyNC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#RU 🇷🇺 | @Raydikalx | E2EF90
 vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=chrome#RU 🇷🇺 | @Raydikalx | 6B5CC7
-vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?path=/v1&security=none&encryption=none&type=ws#RU 🇷🇺 | @Raydikalx | D2E464
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?path=/v1&security=none&encryption=none&host=live.ok.ru&type=ws#RU 🇷🇺 | @Raydikalx | 788DD7

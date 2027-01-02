@@ -3,13 +3,12 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — CHILE (CL) — 6 configs
+# @Raydikalx — CHILE (CL) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@207.210.103.18:19999#CL 🇨🇱 | @Raydikalx | 11F6C7
-vless://1d0e8e53-6999-4752-ac21-c0c54ff5bc09@162.159.141.236:8443?alpn=h3,h2&encryption=none&extra={%22mode%22:%22auto%22}&fp=chrome&host=hktk.210z.dev&mode=auto&path=/tiktok&security=tls&sni=hktk.210z.dev&type=xhttp#CL 🇨🇱 | @Raydikalx | E4CE74
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.103.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#CL 🇨🇱 | @Raydikalx | E08BB8
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?&security=reality&flow=xtls-rprx-vision&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&sid=fc3c7dcee5b06c3b&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#CL 🇨🇱 | @Raydikalx | 6FA772
 vmess://eyJ2IjpudWxsLCJwcyI6IkNMIPCfh6jwn4exIHwgQFJheWRpa2FseCB8IDZGNEJGRCIsImFkZCI6IjIwNy4yMTAuMTAzLjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJDTCDwn4eo8J+HsSB8IEBSYXlkaWthbHggfCA2RjRCRkQifQ==
-vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=%2F&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#CL 🇨🇱 | @Raydikalx | 6FA772
 vless://1d0e8e53-6999-4752-ac21-c0c54ff5bc09@api24-normal-alisg.tiktokv.com:8443?encryption=none&fp=chrome&host=hktk.210z.dev&mode=auto&path=/tiktok&security=tls&sni=hktk.210z.dev&type=xhttp#CL 🇨🇱 | @Raydikalx | ABFE79

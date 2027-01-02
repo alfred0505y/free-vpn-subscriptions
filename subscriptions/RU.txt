@@ -3,10 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — RUSSIA (RU) — 3 configs
+# @Raydikalx — RUSSIA (RU) — 4 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # country: where the traffic comes OUT, measured in this update (DB-IP on the exit address)
 # note: the server itself may stand elsewhere; for tunnels see Tunnels/
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#RU 🇷🇺 | @Raydikalx | E2EF90
+vless://c88f176d-d745-4a8f-9432-b8e3f9f7b048@185.228.74.217:8443?flow=xtls-rprx-vision&security=reality&sni=ya.ru&fp=firefox&pbk=-6lTrwf1U9WkAmXdKg4tpOTLrriHYO3opK3B4pbr62I&sid=c39d3786#RU 🇷🇺 | @Raydikalx | 5E2B48
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.100:443?security=reality&sni=3ac64dg.msk5.hopnode.icu&fp=firefox&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&sid=36042356472229fd&type=grpc&serviceName=df15f9ab7ee1#RU 🇷🇺 | @Raydikalx | EEB07D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#RU 🇷🇺 | @Raydikalx | E2EF90
 vmess://eyJhZGQiOiIxMzYuMTc2LjEyNC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlJVIPCfh7fwn4e6IHwgQFJheWRpa2FseCB8IDA5RDFGRiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.124.9:19999#RU 🇷🇺 | @Raydikalx | 45549E
